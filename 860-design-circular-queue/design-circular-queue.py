@@ -25,7 +25,7 @@ class MyCircularQueue:
     def Rear(self) -> int:
         if self.isEmpty():
             return -1
-        return self.q[(self.r-1)%self.c]
+        return self.q[self.r-1]
     def isEmpty(self) -> bool:
         return self.s==0
     def isFull(self) -> bool:
